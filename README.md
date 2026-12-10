@@ -1,6 +1,6 @@
 # Shaxsiy portfolio va rezyume
 
-**Shokirjonov Muhammadyusuf Shokirjon o'g'li** uchun shaxsiy portfolio va rezyume
+**Shokirjonov Muhammadyusuf Shavkatjon o'g'li** uchun shaxsiy portfolio va rezyume
 sayti. Sayt HTML, CSS va JavaScript yordamida, uchta alohida fayl turida
 yaratilgan.
 
