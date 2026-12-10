@@ -64,8 +64,8 @@ bosing. Brauzerning chop etish oynasida **"Save as PDF"** ni tanlang.
 
 Sayt GitHub Pages orqali joylashtirilgan:
 
-- Repozitoriy: **github.com/muhtorov292-mb/muhtorov292-mb.github.io**
-- Jonli manzil: **https://muhtorov292-mb.github.io/**
+- Repozitoriy: **github.com/muhammadusufsokirzonov-dev/muhammadusufsokirzonov-dev.github.io**
+- Jonli manzil: **https://muhammadusufsokirzonov-dev.github.io/**
 
 Pages `main` branch ildizidan (`/`) avtomatik yangilanadi. O'zgartirish
 kiritgandan so'ng quyidagini bajarish kifoya:
